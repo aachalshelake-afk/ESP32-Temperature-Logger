@@ -23,6 +23,9 @@ The readings are displayed every 2 seconds.
 Temperature: 24°C
 Humidity: 98%
 
+## Wokwi Simulation
+[Click here to view the project](https://wokwi.com/projects/482903371484179457)
+
 ## Project Files
 - sketch.ino – Main program code.
 - diagram.json – Circuit connections.
