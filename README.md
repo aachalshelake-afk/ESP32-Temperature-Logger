@@ -32,3 +32,19 @@ Humidity: 98%
 
 ## Author
 Aachal Shelake
+
+
+**Week 2 – Advanced Data Logging**
+
+In Week 2, the project was enhanced with additional features:
+
+- Ring buffer to store the latest 15 readings.
+- WiFi connectivity and NTP time synchronization.
+- LittleFS flash storage.
+- CSV data logging.
+- Data persistence after software restart.
+
+Week 2 Repository: "Click here to view Week 2 project" (PASTE_WEEK_2_GITHUB_LINK_HERE)
+
+Week 2 Wokwi Simulation:
+https://wokwi.com/projects/484124393486494721
