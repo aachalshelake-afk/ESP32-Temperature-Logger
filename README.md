@@ -60,7 +60,7 @@ In Week 3, the project was upgraded to host a real-time web interface and send t
 - Automated cloud data logging to ThingSpeak via HTTP GET requests.
 - WiFi connectivity and NTP time synchronization.
 
-Week 3 Repository: [Click here to view Week 3 project]()
+Week 3 Repository: [Click here to view Week 3 project](https://github.com/aachalshelake-afk/ESP32-Temperature-Logger-week-3)
 
 Week 3 Wokwi Simulation:
 https://wokwi.com/projects/484188686751577089
