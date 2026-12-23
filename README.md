@@ -64,3 +64,22 @@ Week 3 Repository: [Click here to view Week 3 project](https://github.com/aachal
 
 Week 3 Wokwi Simulation:
 https://wokwi.com/projects/484188686751577089
+
+
+**Week 4 – Low-Power Sleep & Battery Optimization**
+
+In Week 4, the project was optimized for battery-powered IoT operation using timer-based sleep cycles:
+
+- Timer-based sleep cycles (`esp_sleep.h`) between sensor readings to minimize power consumption.
+- Persistent wake-up counter stored in RTC memory (`RTC_DATA_ATTR`) across sleep cycles.
+- Serial Monitor logging of wake-up causes, active cycle duration, and NTP timestamps.
+- Datasheet-based current and battery life estimation (extending battery life from ~12.5 hours to ~115 days).
+- Automated cloud telemetry upload to ThingSpeak.
+
+Week 4 Repository: [Click here to view Week 4 project](https://github.com/aachalshelake-afk/ESP32-Temperature-Logger-week-4/blob/main/README.md)
+
+Week 4 Wokwi Simulation:
+https://wokwi.com/projects/484193023727841281
+
+Week 4 Demo Video:
+https://drive.google.com/file/d/1isj74f8bfxubqh_b7zHaaMqIox6GULf3/view?usp=drivesdk
