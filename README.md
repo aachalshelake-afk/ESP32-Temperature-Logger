@@ -48,3 +48,19 @@ Week 2 Repository: "Click here to view Week 2 project" (https://github.com/aacha
 
 Week 2 Wokwi Simulation:
 https://wokwi.com/projects/484124393486494721
+
+
+**Week 3 – IoT Web Dashboard & Cloud Integration**
+
+In Week 3, the project was upgraded to host a real-time web interface and send telemetry to the cloud:
+
+- Local HTTP WebServer running on port 80 (`WebServer`).
+- Live HTML dashboard displaying current temperature and humidity with an interactive Chart.js graph (`/`).
+- RESTful JSON API endpoint (`/data`) for programmatic sensor data retrieval.
+- Automated cloud data logging to ThingSpeak via HTTP GET requests.
+- WiFi connectivity and NTP time synchronization.
+
+Week 3 Repository: [Click here to view Week 3 project]()
+
+Week 3 Wokwi Simulation:
+https://wokwi.com/projects/484188686751577089
